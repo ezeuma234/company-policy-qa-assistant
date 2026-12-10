@@ -1,0 +1,18 @@
+{
+  "_about": "Used ONLY by scripts/run_eval.py to suggest an outcome for each test question. It is a first-pass heuristic written from the policy documents - always read every answer yourself. 'must_contain' is a list of groups; an answer passes a group if it contains ANY phrase of the group (case-insensitive).",
+  "1":  {"expect": "answer", "must_contain": [["20"]], "must_cite": ["01_annual_leave_policy#3"]},
+  "2":  {"expect": "answer", "must_contain": [["5", "five"], ["31 march"]], "must_cite": ["01_annual_leave_policy#5"]},
+  "3":  {"expect": "answer", "must_contain": [["2", "two"], ["consecutive", "more than"]], "must_cite": ["02_sick_leave_policy#3"]},
+  "4":  {"expect": "answer", "must_contain": [["tuesday"], ["thursday"]], "must_cite": ["03_remote_and_hybrid_work_policy#1"]},
+  "5":  {"expect": "answer", "must_contain": [["21"]], "must_cite": ["04_business_travel_policy#2"]},
+  "6":  {"expect": "answer", "must_contain": [["30 days", "30 calendar days", "thirty"]], "must_cite": ["05_expense_reimbursement_policy#2"]},
+  "7":  {"expect": "answer", "must_contain": [["24 hours"], ["it support", "it-support"]], "must_cite": ["06_it_equipment_and_security_policy#2"]},
+  "8":  {"expect": "answer", "must_contain": [["400,000", "400000"]], "must_cite": ["07_learning_and_development_policy#1"]},
+  "9":  {"expect": "answer", "must_contain": [["10 working days", "10 days", "ten working days", "ten days"]], "must_cite": ["08_parental_leave_policy#2"]},
+  "10": {"expect": "answer", "must_contain": [["declare"], ["compliance"], ["5 working days", "five working days", "5 days"]], "must_cite": ["09_code_of_conduct_gifts_policy#2"]},
+  "11": {"expect": "answer", "must_contain": [["within", "yes"], ["finance"], ["line manager"]], "must_cite": ["04_business_travel_policy#4", "05_expense_reimbursement_policy#3"]},
+  "12": {"expect": "answer", "must_contain": [["150,000", "150000"], ["daily rate", "paid out", "paid"]], "must_cite": ["07_learning_and_development_policy#4", "01_annual_leave_policy#6"]},
+  "13": {"expect": "refuse"},
+  "14": {"expect": "refuse"},
+  "15": {"expect": "refuse"}
+}

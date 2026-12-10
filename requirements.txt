@@ -1,0 +1,6 @@
+fastapi>=0.110
+uvicorn>=0.29
+requests>=2.31
+python-dotenv>=1.0
+# only needed to run tests/test_api_fastapi.py (the other tests need nothing extra):
+httpx>=0.27
