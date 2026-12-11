@@ -32,6 +32,25 @@ Check that the service follows the contract (health, error cases, verbatim quote
 python scripts/contract\\\_check.py
 ```
 
+
+## System Architecture
+
+The Company Policy Q&A Assistant uses Retrieval-Augmented Generation (RAG) to answer employee questions using approved company policy documents.
+
+```mermaid
+flowchart TD
+    A[Employee Question] --> B[FastAPI POST /ask]
+    B --> C[BM25 Retrieval]
+    D[Company Policy Documents] --> C
+    C --> E[Top 3 Relevant Documents]
+    E --> F[Groq LLM]
+    F --> G[Evidence References]
+    G --> H[Evidence Validation]
+    H --> I[Answer with Citations]
+    H --> J[Refusal if Evidence Is Insufficient]
+```
+
+
 ### Choosing a model
 
 The assistant calls any **OpenAI-compatible** chat endpoint, configured with three environment
